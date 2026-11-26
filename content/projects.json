@@ -10,6 +10,7 @@
     {
       "name": "PRADA",
       "start": "2026-02",
+      "end": "2026-11",
       "area": "e-commerce",
       "tech": ["Flutter", "Cubit", "Contentful CMS", "Algolia", "GraphQL"],
       "description": "A luxury e-commerce application designed to deliver a premium shopping experience, allowing customers to explore Prada's collections, discover products, and shop through a seamless, personalized digital experience.",
